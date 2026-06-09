@@ -1,0 +1,82 @@
+website name:- easytool0 
+logo :-https://easytool0.wordpress.com/wp-content/uploads/2026/06/wp-1780801678932.jpg
+pages:- home 
+         -toollist
+          --image
+          ---Image Compressor
+          ---Image Resizer
+          ---Format Converter
+          ---Image Cropper
+          ---Background Remover
+          ---Image Upscaler
+          ---Watermark Adder
+          ---Color Picker
+          ---Image to Base64
+          ---EXIF Data Viewer      
+          --vedio
+          ---Video Compressor
+          ---Video Converter
+          ---Frame Extractor
+          ---Audio Remover
+          ---Audio Extractor
+          ---Video Merger
+          ---Video Rotator
+          ---Subtitle Adder
+          ---Video Cropper
+          ---Speed Changer
+          --sound
+         ---Audio Converter
+         ---Audio Trimmer
+         ---Volume Booster
+         ---Noise Remover
+         ---Audio Compressor
+         ---Audio Merger
+         ---Speed Changer
+         ---Voice Recorder
+         ---Ringtone Maker
+         ---Speech to Text
+         ---BPM Detector
+         ---Waveform Visualizer
+          --onist 
+         ---Aspect Ratio Calculator
+         ---Canvas Resizer
+         ---Safe Zone Checker
+         ---Grid Overlay Tool
+         ---Pixel Perfect Cropper
+         ---Batch Resizer
+         ---Perspective Corrector
+         ---Social Media Sizer
+         ---Print Size Calculator
+         ---Sprite Sheet Generator
+          --ai powered 
+         ---AI Image Upscaler
+         ---Background Remover
+         ---AI Photo Enhancer
+         ---AI Image Generator
+         ---AI Object Remover
+         ---AI Face Restorer
+         ---AI Speech to Text
+         ---AI Noise Remover
+         ---AI Alt Text Generator
+         ---AI Colorizer
+          --other 
+         ---Color Picker
+         ---Unit Converter
+         ---CSS Minifier
+         ---JS Minifier
+         ---Text Formatter
+         ---URL Encoder / Decoder
+         ---JSON Formatter
+         ---Password Generator
+         ---Word Counter
+         ---QR Code Generator
+          --custom request 
+         ---Submit a Tool Idea
+         ---Priority Request
+         ---Report a Bug
+         ---Request Improvement
+         ---Collaborate With Us
+         ---Contact Us
+         --- How Custom Requests Work
+         -about 
+          
